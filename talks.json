@@ -1,0 +1,52 @@
+
+[
+  {
+    "title": "The Future of JavaScript",
+    "speakers": ["Jane Doe"],
+    "categories": ["JavaScript", "Web Development"],
+    "duration": 60,
+    "description": "A deep dive into the upcoming features of JavaScript and how they will shape the future of web development.",
+    "startTime": "10:00 AM"
+  },
+  {
+    "title": "Advanced CSS Techniques",
+    "speakers": ["John Smith"],
+    "categories": ["CSS", "Frontend"],
+    "duration": 60,
+    "description": "Learn about modern CSS features like Grid, Flexbox, and custom properties to create complex and responsive layouts.",
+    "startTime": "11:10 AM"
+  },
+  {
+    "title": "Building Scalable APIs with Node.js",
+    "speakers": ["Peter Jones", "Mary Johnson"],
+    "categories": ["Node.js", "Backend", "API"],
+    "duration": 60,
+    "description": "An in-depth look at building scalable and maintainable APIs with Node.js and Express.",
+    "startTime": "12:20 PM"
+  },
+  {
+    "title": "State Management in React",
+    "speakers": ["David Williams"],
+    "categories": ["React", "JavaScript", "Frontend"],
+    "duration": 60,
+    "description": "A comprehensive overview of different state management solutions in React, including Redux and the Context API.",
+    "startTime": "2:30 PM"
+  },
+  {
+    "title": "Introduction to Machine Learning with Python",
+    "speakers": ["Emily Brown"],
+    "categories": ["Python", "Machine Learning"],
+    "duration": 60,
+    "description": "Get started with machine learning using Python's popular libraries like Scikit-learn and TensorFlow.",
+    "startTime": "3:40 PM"
+  },
+  {
+    "title": "DevOps for Beginners",
+    "speakers": ["Michael Davis", "Sarah Wilson"],
+    "categories": ["DevOps", "CI/CD"],
+    "duration": 60,
+    "description": "A beginner-friendly introduction to DevOps principles and practices, including continuous integration and continuous deployment.",
+    "startTime": "4:50 PM"
+  }
+]
+
